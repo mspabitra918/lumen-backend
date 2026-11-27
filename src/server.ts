@@ -47,6 +47,8 @@ app.use(
       "http://localhost:3001",
       "https://path-loan-frontend.vercel.app",
       "https://path-loan-admin-fe.vercel.app",
+      "https://lumen-admin-fe.vercel.app",
+      "https://lumen-frontend-five.vercel.app",
     ],
     credentials: true,
   }),
